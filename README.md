@@ -1,3 +1,9 @@
+<!-- ============================================================================
+     README NUEVO → Stritu/Visualizacion-de-juegos-y-psicologia/README.md
+     Reemplaza los marcadores [Pestaña 1]/[Pestaña 2] por los nombres reales
+     y añade capturas reales en docs/ (Power BI Desktop: Exportar imagen).
+     ============================================================================ -->
+
 # Visualización de juegos y psicología
 
 Dos pestañas interactivas de **Power BI** construidas sobre datos de gaming y
@@ -20,6 +26,12 @@ juego y las variables de comportamiento/hábitos con distintos perfiles de jugad
 Ambas pestañas son interactivas: los filtros y segmentadores permiten explorar
 los datos por las dimensiones disponibles.
 
+<!-- Capturas por pestaña:
+| Pestaña 1 | Pestaña 2 |
+| --- | --- |
+| ![Pestaña 1](docs/pestana-1.png) | ![Pestaña 2](docs/pestana-2.png) |
+-->
+
 ## Cómo verlo
 
 1. Descarga o clona el repo.
@@ -39,3 +51,7 @@ No se necesitan credenciales ni conexiones externas para abrir el archivo.
 [Aquí puedes explicar la fuente de los datos, el periodo cubierto y cualquier
 decisión de modelado relevante. Esto es lo que más valoran los reclutadores:
 saber de dónde salen los números y por qué elegiste esos gráficos.]
+
+---
+
+**Temas sugeridos para el repo** (`About` → engranaje): `powerbi`, `data-visualization`, `dashboards`, `dax`, `gaming`, `psychology`, `data-analysis`.
